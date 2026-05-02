@@ -1,0 +1,2453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary Meta -->
+  <title>Clínica UltraDoctor — Medicina Especializada em Teixeira de Freitas/BA</title>
+  <meta name="description" content="Há mais de 10 anos no extremo sul da Bahia, a Clínica UltraDoctor reúne consultas médicas especializadas, exames, fisioterapia, psicologia e fonoaudiologia em um só lugar. Agende pelo WhatsApp." />
+  <meta name="keywords" content="clínica médica Teixeira de Freitas, UltraDoctor, médico Teixeira de Freitas, urologia Teixeira de Freitas, otorrino Teixeira de Freitas, fisioterapia, psicologia, fonoaudiologia, exames Bahia, extremo sul Bahia" />
+  <meta name="author" content="Clínica UltraDoctor" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ultradoctor.com.br/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Clínica UltraDoctor — Medicina Especializada em Teixeira de Freitas" />
+  <meta property="og:description" content="Especialidades médicas, exames e terapias multidisciplinares no extremo sul da Bahia. Agende sua consulta." />
+  <meta property="og:url" content="https://ultradoctor.com.br/" />
+  <meta property="og:site_name" content="Clínica UltraDoctor" />
+  <meta property="og:image" content="https://ultradoctor.com.br/og-image.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Clínica UltraDoctor — Medicina Especializada" />
+  <meta name="twitter:description" content="Há 10 anos cuidando da saúde do extremo sul da Bahia." />
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#0E3B2E" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230E3B2E'/%3E%3Cpath d='M50 25 L50 75 M25 50 L75 50' stroke='%23C9A961' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "Clínica UltraDoctor",
+    "alternateName": "Policlínica CBV",
+    "description": "Clínica de medicina especializada com mais de 10 anos de atuação no extremo sul da Bahia. Consultas, exames, fisioterapia, psicologia e fonoaudiologia.",
+    "image": "https://ultradoctor.com.br/og-image.jpg",
+    "logo": "https://ultradoctor.com.br/logo.png",
+    "url": "https://ultradoctor.com.br/",
+    "telephone": "+5573999840511",
+    "email": "financeiro.ultradoctor@gmail.com",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Águas Claras, 813",
+      "addressLocality": "Teixeira de Freitas",
+      "addressRegion": "BA",
+      "postalCode": "45990-280",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -17.5395,
+      "longitude": -39.7416
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    ],
+    "medicalSpecialty": [
+      "Urology",
+      "Otolaryngology",
+      "Physiotherapy",
+      "Psychology",
+      "SpeechPathology"
+    ],
+    "sameAs": [
+      "https://www.instagram.com/ultradoctor_/",
+      "https://www.facebook.com/UltraDoctorEsp/"
+    ]
+  }
+  </script>
+
+  <style>
+    /* ==========  RESET & TOKENS  ========== */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; }
+    img, svg { display: block; max-width: 100%; }
+    button { font: inherit; cursor: pointer; border: none; background: none; }
+    a { color: inherit; text-decoration: none; }
+
+    :root {
+      /* Palette — boutique medical: deep forest + cream + clay */
+      --bg: #F5F1E8;
+      --bg-warm: #EFE9DA;
+      --paper: #FAF7F0;
+      --ink: #0E1F18;
+      --ink-mid: #4A5A52;
+      --ink-soft: #7A8780;
+      --green-deep: #0E3B2E;
+      --green-mid: #1F5A45;
+      --green-light: #C5D6CC;
+      --clay: #B85C38;
+      --clay-soft: #D9A48A;
+      --gold: #C9A961;
+      --line: #D9D2BE;
+
+      /* Type */
+      --serif: 'Fraunces', 'Playfair Display', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Layout */
+      --max: 1280px;
+      --pad: clamp(20px, 5vw, 64px);
+      --radius: 14px;
+    }
+
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    /* ==========  HEADER  ========== */
+    .header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 18px var(--pad);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      background: rgba(245, 241, 232, 0);
+      backdrop-filter: blur(0);
+    }
+    .header.scrolled {
+      background: rgba(245, 241, 232, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--line);
+      padding: 14px var(--pad);
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: var(--green-deep);
+    }
+    .logo-mark {
+      width: 36px; height: 36px;
+      background: var(--green-deep);
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      font-size: 22px;
+      font-weight: 600;
+    }
+    .logo span { font-style: italic; font-weight: 300; }
+
+    .nav {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+    .nav a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink);
+      transition: color 0.2s;
+      position: relative;
+    }
+    .nav a:hover { color: var(--green-deep); }
+    .nav a::after {
+      content: '';
+      position: absolute;
+      left: 0; right: 0; bottom: -4px;
+      height: 1px;
+      background: var(--green-deep);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.3s ease;
+    }
+    .nav a:hover::after { transform: scaleX(1); transform-origin: left; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 100px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--green-deep);
+      color: var(--bg);
+    }
+    .btn-primary:hover {
+      background: var(--ink);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px -10px rgba(14, 59, 46, 0.4);
+    }
+    .btn-outline {
+      border: 1px solid var(--green-deep);
+      color: var(--green-deep);
+    }
+    .btn-outline:hover {
+      background: var(--green-deep);
+      color: var(--bg);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: var(--green-deep);
+      color: var(--bg);
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ==========  HERO  ========== */
+    .hero {
+      min-height: 100vh;
+      padding: 140px var(--pad) 80px;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -200px; right: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, var(--green-light), transparent 60%);
+      opacity: 0.5;
+      pointer-events: none;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--green-mid);
+      margin-bottom: 24px;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      width: 30px; height: 1px;
+      background: var(--green-mid);
+    }
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(40px, 6vw, 76px);
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+      font-weight: 400;
+      color: var(--green-deep);
+      margin: 0 0 28px;
+    }
+    .hero h1 em {
+      font-style: italic;
+      font-weight: 300;
+      color: var(--clay);
+    }
+    .hero p.lead {
+      font-size: clamp(16px, 1.6vw, 19px);
+      color: var(--ink-mid);
+      max-width: 520px;
+      margin: 0 0 40px;
+      line-height: 1.55;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .hero-meta {
+      margin-top: 56px;
+      display: flex;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .hero-meta-item .label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ink-soft);
+      margin-bottom: 4px;
+    }
+    .hero-meta-item .value {
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 500;
+      color: var(--green-deep);
+      letter-spacing: -0.02em;
+    }
+    .hero-meta-item .value sup {
+      font-size: 14px;
+      color: var(--clay);
+      vertical-align: super;
+    }
+
+    /* Hero visual */
+    .hero-visual {
+      position: relative;
+      aspect-ratio: 4/5;
+      max-height: 640px;
+    }
+    .hero-card {
+      position: absolute;
+      background: var(--paper);
+      border-radius: var(--radius);
+      box-shadow: 0 30px 60px -20px rgba(14, 31, 24, 0.15);
+      border: 1px solid var(--line);
+    }
+    .hero-card-main {
+      inset: 0;
+      background:
+        linear-gradient(135deg, rgba(14, 59, 46, 0.92), rgba(31, 90, 69, 0.85)),
+        radial-gradient(circle at 30% 20%, var(--green-mid), var(--green-deep));
+      color: var(--bg);
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+    .hero-card-main::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cdefs%3E%3Cpattern id='g' x='0' y='0' width='30' height='30' patternUnits='userSpaceOnUse'%3E%3Ccircle cx='15' cy='15' r='1' fill='%23C9A961' opacity='0.15'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='200' height='200' fill='url(%23g)'/%3E%3C/svg%3E");
+      opacity: 0.6;
+      pointer-events: none;
+    }
+    .hero-card-cross {
+      position: relative;
+      z-index: 2;
+      width: 80px; height: 80px;
+      display: grid;
+      place-items: center;
+      background: rgba(201, 169, 97, 0.15);
+      border: 1px solid var(--gold);
+      border-radius: 16px;
+      color: var(--gold);
+    }
+    .hero-card-bottom {
+      position: relative;
+      z-index: 2;
+    }
+    .hero-card-bottom .micro {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      opacity: 0.7;
+      margin-bottom: 12px;
+    }
+    .hero-card-bottom h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 26px;
+      letter-spacing: -0.02em;
+      margin: 0 0 6px;
+      line-height: 1.2;
+    }
+    .hero-card-bottom p {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.75;
+      max-width: 280px;
+    }
+
+    .hero-card-tag {
+      bottom: -32px; left: -40px;
+      padding: 22px 26px;
+      background: var(--paper);
+      border-radius: 12px;
+      width: 240px;
+      transform: rotate(-2deg);
+    }
+    .hero-card-tag .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .hero-card-tag .tag-dot {
+      width: 10px; height: 10px;
+      background: #4ade80;
+      border-radius: 50%;
+      box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.2);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.2); }
+      50% { box-shadow: 0 0 0 8px rgba(74, 222, 128, 0); }
+    }
+    .hero-card-tag .tag-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ink-soft);
+    }
+    .hero-card-tag .tag-text {
+      font-family: var(--serif);
+      font-size: 18px;
+      color: var(--green-deep);
+      margin-top: 4px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-card-stat {
+      top: -20px; right: -30px;
+      padding: 20px 28px;
+      background: var(--clay);
+      color: var(--bg);
+      border-radius: 12px;
+      transform: rotate(3deg);
+    }
+    .hero-card-stat .num {
+      font-family: var(--serif);
+      font-size: 38px;
+      font-weight: 500;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+    .hero-card-stat .desc {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      opacity: 0.85;
+      margin-top: 6px;
+    }
+
+    /* ==========  SECTIONS  ========== */
+    section {
+      padding: 100px var(--pad);
+      position: relative;
+    }
+    .container {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 64px;
+    }
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--clay);
+      margin-bottom: 20px;
+    }
+    .section-eyebrow::before {
+      content: '';
+      width: 30px; height: 1px;
+      background: var(--clay);
+    }
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(32px, 4.5vw, 56px);
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      font-weight: 400;
+      color: var(--green-deep);
+      margin: 0 0 20px;
+    }
+    .section-title em {
+      font-style: italic;
+      font-weight: 300;
+      color: var(--clay);
+    }
+    .section-sub {
+      font-size: 17px;
+      color: var(--ink-mid);
+      max-width: 600px;
+      margin: 0;
+    }
+
+    /* ==========  ABOUT  ========== */
+    .about {
+      background: var(--bg-warm);
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+    .about-text p {
+      font-size: 17px;
+      color: var(--ink-mid);
+      margin: 0 0 20px;
+      line-height: 1.65;
+    }
+    .about-text p:first-of-type::first-letter {
+      font-family: var(--serif);
+      font-size: 64px;
+      float: left;
+      line-height: 0.85;
+      padding: 8px 12px 0 0;
+      color: var(--green-deep);
+      font-weight: 500;
+    }
+    .about-pillars {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .pillar {
+      padding: 28px;
+      background: var(--paper);
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+    }
+    .pillar-icon {
+      width: 44px; height: 44px;
+      background: var(--green-light);
+      color: var(--green-deep);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+    }
+    .pillar h4 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 19px;
+      margin: 0 0 8px;
+      letter-spacing: -0.01em;
+      color: var(--green-deep);
+    }
+    .pillar p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-mid);
+      line-height: 1.55;
+    }
+
+    /* ==========  SPECIALTIES  ========== */
+    .specialties-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .specialty {
+      background: var(--paper);
+      padding: 40px 36px;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      cursor: default;
+    }
+    .specialty::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, var(--green-deep), var(--green-mid));
+      opacity: 0;
+      transition: opacity 0.4s;
+      z-index: 0;
+    }
+    .specialty:hover::before { opacity: 1; }
+    .specialty:hover .specialty-icon { background: rgba(201, 169, 97, 0.2); color: var(--gold); }
+    .specialty:hover h3, .specialty:hover p, .specialty:hover .specialty-num { color: var(--bg); }
+    .specialty > * { position: relative; z-index: 1; }
+    .specialty-num {
+      font-family: var(--serif);
+      font-size: 13px;
+      color: var(--ink-soft);
+      letter-spacing: 0.05em;
+      transition: color 0.4s;
+    }
+    .specialty-icon {
+      width: 56px; height: 56px;
+      background: var(--green-light);
+      color: var(--green-deep);
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      margin: 20px 0 24px;
+      transition: all 0.4s;
+    }
+    .specialty h3 {
+      font-family: var(--serif);
+      font-size: 24px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      color: var(--green-deep);
+      margin: 0 0 12px;
+      line-height: 1.15;
+      transition: color 0.4s;
+    }
+    .specialty p {
+      font-size: 14px;
+      color: var(--ink-mid);
+      margin: 0;
+      line-height: 1.6;
+      transition: color 0.4s;
+    }
+
+    /* ==========  DIFFERENTIATORS  ========== */
+    .differentiators {
+      background: var(--green-deep);
+      color: var(--bg);
+      position: relative;
+      overflow: hidden;
+    }
+    .differentiators::before {
+      content: '';
+      position: absolute;
+      top: -300px; left: -300px;
+      width: 800px; height: 800px;
+      background: radial-gradient(circle, rgba(201, 169, 97, 0.12), transparent 60%);
+      pointer-events: none;
+    }
+    .differentiators .section-title { color: var(--bg); }
+    .differentiators .section-title em { color: var(--gold); }
+    .differentiators .section-eyebrow { color: var(--gold); }
+    .differentiators .section-eyebrow::before { background: var(--gold); }
+    .differentiators .section-sub { color: rgba(245, 241, 232, 0.7); }
+
+    .diff-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      margin-top: 60px;
+    }
+    .diff-item {
+      padding-top: 32px;
+      border-top: 1px solid rgba(201, 169, 97, 0.3);
+    }
+    .diff-num {
+      font-family: var(--serif);
+      font-size: 13px;
+      color: var(--gold);
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+    .diff-item h4 {
+      font-family: var(--serif);
+      font-size: 24px;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin: 0 0 12px;
+      line-height: 1.2;
+    }
+    .diff-item p {
+      font-size: 14px;
+      color: rgba(245, 241, 232, 0.7);
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    /* ==========  LOCATION  ========== */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 60px;
+      align-items: stretch;
+    }
+    .location-info {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .info-block {
+      padding: 28px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      display: flex;
+      gap: 18px;
+    }
+    .info-block-icon {
+      flex: 0 0 44px;
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: var(--green-deep);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+    }
+    .info-block .micro {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ink-soft);
+      margin-bottom: 6px;
+    }
+    .info-block h4 {
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 500;
+      margin: 0 0 4px;
+      color: var(--green-deep);
+      letter-spacing: -0.01em;
+    }
+    .info-block p, .info-block a {
+      margin: 0;
+      font-size: 15px;
+      color: var(--ink-mid);
+      line-height: 1.5;
+    }
+    .info-block a:hover { color: var(--green-deep); text-decoration: underline; }
+
+    .map-wrap {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      min-height: 480px;
+      position: relative;
+      background: var(--paper);
+    }
+    .map-wrap iframe {
+      width: 100%; height: 100%; min-height: 480px;
+      border: 0;
+      filter: saturate(0.9) contrast(0.95);
+    }
+
+    /* ==========  CTA  ========== */
+    .cta {
+      background: var(--bg-warm);
+      padding: 120px var(--pad);
+      text-align: center;
+    }
+    .cta-inner {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .cta h2 {
+      font-family: var(--serif);
+      font-size: clamp(36px, 5vw, 64px);
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      font-weight: 400;
+      color: var(--green-deep);
+      margin: 0 0 24px;
+    }
+    .cta h2 em {
+      font-style: italic;
+      font-weight: 300;
+      color: var(--clay);
+    }
+    .cta p {
+      font-size: 18px;
+      color: var(--ink-mid);
+      margin: 0 0 40px;
+      max-width: 560px;
+      margin-inline: auto;
+    }
+    .cta-actions {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-lg {
+      padding: 18px 36px;
+      font-size: 16px;
+    }
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+    }
+    .btn-whatsapp:hover {
+      background: #1FAA52;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px -10px rgba(37, 211, 102, 0.5);
+    }
+
+    /* ==========  FOOTER  ========== */
+    footer {
+      background: var(--ink);
+      color: var(--bg);
+      padding: 80px var(--pad) 32px;
+    }
+    .footer-grid {
+      max-width: var(--max);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 60px;
+      padding-bottom: 60px;
+      border-bottom: 1px solid rgba(245, 241, 232, 0.1);
+    }
+    .footer-brand .logo {
+      color: var(--bg);
+    }
+    .footer-brand .logo-mark {
+      background: var(--gold);
+      color: var(--ink);
+    }
+    .footer-brand p {
+      margin: 24px 0 0;
+      font-size: 14px;
+      color: rgba(245, 241, 232, 0.6);
+      line-height: 1.6;
+      max-width: 360px;
+    }
+    .footer-col h5 {
+      font-family: var(--serif);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-weight: 500;
+      margin: 0 0 20px;
+      color: var(--gold);
+    }
+    .footer-col ul { list-style: none; padding: 0; margin: 0; }
+    .footer-col li { margin-bottom: 12px; }
+    .footer-col a, .footer-col p {
+      font-size: 14px;
+      color: rgba(245, 241, 232, 0.65);
+      transition: color 0.2s;
+      margin: 0 0 12px;
+    }
+    .footer-col a:hover { color: var(--gold); }
+
+    .footer-bottom {
+      max-width: var(--max);
+      margin: 32px auto 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: rgba(245, 241, 232, 0.4);
+    }
+    .footer-bottom .legal {
+      display: flex; gap: 24px; flex-wrap: wrap;
+    }
+
+    /* ==========  MANIFESTO  ========== */
+    .manifesto {
+      padding: 140px var(--pad);
+      text-align: center;
+      background: var(--bg);
+      position: relative;
+      overflow: hidden;
+    }
+    .manifesto::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 1100px; height: 1100px;
+      background: radial-gradient(circle, var(--green-light) 0%, transparent 50%);
+      opacity: 0.35;
+      pointer-events: none;
+    }
+    .manifesto-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .manifesto-mark {
+      font-family: var(--serif);
+      font-size: 80px;
+      line-height: 0.5;
+      color: var(--clay);
+      opacity: 0.4;
+      margin-bottom: 16px;
+      font-style: italic;
+    }
+    .manifesto h2 {
+      font-family: var(--serif);
+      font-size: clamp(28px, 4.2vw, 52px);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      font-weight: 300;
+      color: var(--green-deep);
+      margin: 0 0 32px;
+      font-style: italic;
+    }
+    .manifesto h2 strong {
+      font-style: normal;
+      font-weight: 500;
+      color: var(--clay);
+    }
+    .manifesto-sig {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 24px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--ink-soft);
+    }
+    .manifesto-sig::before, .manifesto-sig::after {
+      content: '';
+      width: 30px; height: 1px;
+      background: var(--ink-soft);
+    }
+
+    /* ==========  PROCESS / COMO ATENDEMOS  ========== */
+    .process {
+      background: var(--bg);
+      padding: 120px var(--pad);
+    }
+    .process-timeline {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 0;
+      margin-top: 60px;
+      position: relative;
+    }
+    .process-timeline::before {
+      content: '';
+      position: absolute;
+      top: 38px; left: 8.33%; right: 8.33%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold) 10%, var(--gold) 90%, transparent);
+    }
+    .process-step {
+      text-align: center;
+      padding: 0 12px;
+      position: relative;
+    }
+    .process-num {
+      width: 76px; height: 76px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 500;
+      color: var(--green-deep);
+      position: relative;
+      z-index: 2;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .process-step:hover .process-num {
+      background: var(--green-deep);
+      color: var(--gold);
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px -10px rgba(14, 59, 46, 0.4);
+    }
+    .process-step h4 {
+      font-family: var(--serif);
+      font-size: 18px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: var(--green-deep);
+      margin: 0 0 10px;
+    }
+    .process-step p {
+      font-size: 13px;
+      color: var(--ink-mid);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* ==========  STRUCTURE / ESTRUTURA E CUIDADO  ========== */
+    .structure {
+      background: var(--bg-warm);
+    }
+    .structure-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 60px;
+    }
+    .structure-card {
+      padding: 40px 32px;
+      background: var(--paper);
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      position: relative;
+      transition: transform 0.4s ease;
+    }
+    .structure-card:hover {
+      transform: translateY(-4px);
+    }
+    .structure-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 60px; height: 3px;
+      background: var(--gold);
+      border-radius: 0 0 4px 4px;
+    }
+    .structure-icon {
+      width: 52px; height: 52px;
+      background: var(--green-deep);
+      color: var(--gold);
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 22px;
+    }
+    .structure-card h4 {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      color: var(--green-deep);
+      margin: 0 0 12px;
+      line-height: 1.2;
+    }
+    .structure-card p {
+      font-size: 14px;
+      color: var(--ink-mid);
+      margin: 0 0 20px;
+      line-height: 1.6;
+    }
+    .structure-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+    }
+    .structure-card li {
+      font-size: 13px;
+      color: var(--ink-mid);
+      padding: 6px 0 6px 22px;
+      position: relative;
+      line-height: 1.5;
+    }
+    .structure-card li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 12px;
+      width: 12px; height: 1px;
+      background: var(--clay);
+    }
+
+    /* ==========  FAQ  ========== */
+    .faq {
+      background: var(--bg);
+    }
+    .faq-grid {
+      max-width: 880px;
+      margin: 60px auto 0;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+      transition: all 0.3s;
+    }
+    .faq-item:first-child {
+      border-top: 1px solid var(--line);
+    }
+    .faq-question {
+      width: 100%;
+      padding: 28px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      text-align: left;
+      font-family: var(--serif);
+      font-size: clamp(18px, 2vw, 22px);
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      color: var(--green-deep);
+      transition: color 0.3s;
+    }
+    .faq-question:hover { color: var(--clay); }
+    .faq-icon {
+      flex-shrink: 0;
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      background: var(--bg-warm);
+      display: grid;
+      place-items: center;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      color: var(--green-deep);
+    }
+    .faq-item.open .faq-icon {
+      background: var(--green-deep);
+      color: var(--gold);
+      transform: rotate(45deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .faq-answer-inner {
+      padding: 0 0 28px;
+      max-width: 720px;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--ink-mid);
+    }
+    .faq-answer-inner p { margin: 0 0 12px; }
+    .faq-answer-inner p:last-child { margin: 0; }
+    .faq-answer-inner strong { color: var(--green-deep); font-weight: 500; }
+
+    @media (max-width: 960px) {
+      .process-timeline {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .process-timeline::before {
+        top: 0; bottom: 0; left: 38px;
+        width: 1px; height: auto; right: auto;
+        background: linear-gradient(180deg, transparent, var(--gold) 10%, var(--gold) 90%, transparent);
+      }
+      .process-step {
+        text-align: left;
+        display: grid;
+        grid-template-columns: 76px 1fr;
+        gap: 24px;
+        align-items: start;
+      }
+      .process-num { margin: 0; }
+      .structure-grid { grid-template-columns: 1fr; gap: 24px; }
+    }
+    @media (max-width: 600px) {
+      .manifesto { padding: 90px var(--pad); }
+      .manifesto-mark { font-size: 60px; }
+      .process { padding: 80px var(--pad); }
+      .faq-question { font-size: 17px; padding: 22px 0; }
+    }
+
+    /* ==========  TEAM MODAL  ========== */
+    .specialty {
+      cursor: pointer;
+    }
+    .specialty-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 18px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--clay);
+      transition: all 0.4s;
+      letter-spacing: 0.02em;
+    }
+    .specialty:hover .specialty-cta {
+      color: var(--gold);
+      gap: 10px;
+    }
+    .specialty-cta svg {
+      transition: transform 0.4s;
+    }
+    .specialty:hover .specialty-cta svg {
+      transform: translateX(4px);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(14, 31, 24, 0);
+      backdrop-filter: blur(0);
+      -webkit-backdrop-filter: blur(0);
+      z-index: 200;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease, backdrop-filter 0.4s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-y: auto;
+    }
+    .modal-backdrop.open {
+      background: rgba(14, 31, 24, 0.6);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .modal {
+      background: var(--bg);
+      border-radius: 20px;
+      max-width: 980px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      transform: scale(0.95) translateY(20px);
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      border: 1px solid var(--line);
+      box-shadow: 0 40px 80px -20px rgba(14, 31, 24, 0.4);
+    }
+    .modal-backdrop.open .modal {
+      transform: scale(1) translateY(0);
+    }
+
+    .modal-close {
+      position: sticky;
+      top: 20px;
+      margin-left: auto;
+      margin-right: 20px;
+      width: 44px; height: 44px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--ink);
+      transition: all 0.3s;
+      z-index: 10;
+      float: right;
+    }
+    .modal-close:hover {
+      background: var(--green-deep);
+      color: var(--bg);
+      transform: rotate(90deg);
+    }
+
+    .modal-header {
+      padding: 50px 50px 30px;
+      border-bottom: 1px solid var(--line);
+    }
+    .modal-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--clay);
+      margin-bottom: 16px;
+    }
+    .modal-eyebrow::before {
+      content: '';
+      width: 24px; height: 1px;
+      background: var(--clay);
+    }
+    .modal h2 {
+      font-family: var(--serif);
+      font-size: clamp(32px, 4vw, 48px);
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      font-weight: 400;
+      color: var(--green-deep);
+      margin: 0 0 12px;
+    }
+    .modal h2 em {
+      font-style: italic;
+      color: var(--clay);
+      font-weight: 300;
+    }
+    .modal-sub {
+      font-size: 16px;
+      color: var(--ink-mid);
+      max-width: 520px;
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .modal-body {
+      padding: 40px 50px 50px;
+    }
+    .doctors-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .doctor-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+    }
+    .doctor-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--green-mid);
+      box-shadow: 0 20px 40px -20px rgba(14, 59, 46, 0.2);
+    }
+    .doctor-avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-family: var(--serif);
+      font-size: 32px;
+      font-weight: 500;
+      color: var(--bg);
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+      background-size: cover;
+      background-position: center;
+    }
+    .doctor-avatar::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      box-shadow: inset 0 0 0 4px rgba(245, 241, 232, 0.4);
+    }
+    .doctor-name {
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 500;
+      letter-spacing: -0.015em;
+      color: var(--green-deep);
+      margin: 0 0 4px;
+      line-height: 1.2;
+    }
+    .doctor-title {
+      font-size: 13px;
+      color: var(--clay);
+      font-style: italic;
+      margin: 0 0 18px;
+    }
+    .doctor-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+    .doctor-meta-row {
+      display: flex;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--ink-mid);
+      line-height: 1.5;
+    }
+    .doctor-meta-row svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--green-mid);
+    }
+    .doctor-meta-row strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+    .doctor-cta {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      background: var(--green-deep);
+      color: var(--bg);
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.3s;
+    }
+    .doctor-cta:hover {
+      background: #25D366;
+      transform: translateY(-2px);
+    }
+
+    .modal-footer-note {
+      margin-top: 40px;
+      padding: 20px 24px;
+      background: var(--bg-warm);
+      border-radius: 12px;
+      border-left: 3px solid var(--gold);
+      font-size: 13px;
+      color: var(--ink-mid);
+      line-height: 1.6;
+    }
+    .modal-footer-note strong {
+      color: var(--green-deep);
+    }
+
+    @media (max-width: 600px) {
+      .modal-header { padding: 36px 24px 24px; }
+      .modal-body { padding: 28px 24px 36px; }
+      .modal-close { right: 16px; top: 16px; }
+      .doctors-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Body lock when modal open */
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    /* ==========  WHATSAPP FLOAT  ========== */
+    .wa-float {
+      position: fixed;
+      bottom: 24px; right: 24px;
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      background: #25D366;
+      color: white;
+      display: grid;
+      place-items: center;
+      z-index: 99;
+      box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+      transition: transform 0.3s;
+      animation: floatPulse 3s infinite;
+    }
+    .wa-float:hover { transform: scale(1.1); }
+    @keyframes floatPulse {
+      0%, 100% { box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4), 0 0 0 0 rgba(37, 211, 102, 0.6); }
+      50% { box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4), 0 0 0 18px rgba(37, 211, 102, 0); }
+    }
+
+    /* ==========  REVEAL ANIMATIONS  ========== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+
+    /* ==========  RESPONSIVE  ========== */
+    @media (max-width: 960px) {
+      .nav { display: none; }
+      .menu-toggle { display: grid; }
+
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        padding-top: 120px;
+      }
+      .hero-visual {
+        max-width: 480px;
+        margin: 0 auto;
+      }
+      .hero-card-tag { left: 0; }
+      .hero-card-stat { right: 0; }
+
+      .about-grid { grid-template-columns: 1fr; gap: 50px; }
+      .about-pillars { grid-template-columns: 1fr 1fr; }
+      .specialties-grid { grid-template-columns: repeat(2, 1fr); }
+      .diff-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+      .location-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 70px var(--pad); }
+      .hero-meta { gap: 24px; }
+      .hero-meta-item .value { font-size: 22px; }
+      .specialties-grid { grid-template-columns: 1fr; }
+      .diff-grid { grid-template-columns: 1fr; }
+      .about-pillars { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .info-block { padding: 22px; }
+      .nav-mobile a { display: block; padding: 10px 0; }
+      .hero-card-tag { width: 200px; padding: 16px 20px; }
+      .hero-card-stat .num { font-size: 30px; }
+    }
+
+    /* ==========  MOBILE NAV  ========== */
+    .nav-mobile {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: var(--bg);
+      z-index: 99;
+      padding: 100px var(--pad) 40px;
+      transform: translateX(100%);
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .nav-mobile.open { transform: translateX(0); }
+    .nav-mobile a {
+      font-family: var(--serif);
+      font-size: 28px;
+      color: var(--green-deep);
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============== HEADER ============== -->
+  <header class="header" id="header">
+    <a href="#top" class="logo" aria-label="Clínica UltraDoctor">
+      <span class="logo-mark">+</span>
+      Ultra<span>Doctor</span>
+    </a>
+    <nav class="nav">
+      <a href="#sobre">A Clínica</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#estrutura">Estrutura</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="https://wa.me/5573999840511?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." class="btn btn-primary" target="_blank" rel="noopener">
+        Agendar consulta
+      </a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </header>
+
+  <nav class="nav-mobile" id="navMobile">
+    <a href="#sobre" onclick="closeMobile()">A Clínica</a>
+    <a href="#atendimento" onclick="closeMobile()">Atendimento</a>
+    <a href="#especialidades" onclick="closeMobile()">Especialidades</a>
+    <a href="#diferenciais" onclick="closeMobile()">Diferenciais</a>
+    <a href="#estrutura" onclick="closeMobile()">Estrutura</a>
+    <a href="#duvidas" onclick="closeMobile()">Dúvidas</a>
+    <a href="#localizacao" onclick="closeMobile()">Localização</a>
+    <a href="https://wa.me/5573999840511?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" style="margin-top: 20px; color: var(--clay);">Agendar pelo WhatsApp →</a>
+  </nav>
+
+  <!-- ============== HERO ============== -->
+  <main id="top">
+  <section class="hero">
+    <div class="hero-content reveal">
+      <div class="hero-eyebrow">Teixeira de Freitas · Bahia</div>
+      <h1>Medicina <em>especializada</em> com cuidado de gente.</h1>
+      <p class="lead">
+        Há mais de uma década, reunimos consultas médicas, exames e terapias multidisciplinares sob um mesmo teto — para que cada paciente do extremo sul da Bahia encontre o cuidado certo em uma só visita.
+      </p>
+      <div class="hero-actions">
+        <a href="https://wa.me/5573999840511?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." class="btn btn-primary btn-lg" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5 0-.2 0-.4-.1-.5 0-.1-.7-1.6-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.5.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a href="#especialidades" class="btn btn-outline btn-lg">Ver especialidades</a>
+      </div>
+
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <div class="label">Anos de tradição</div>
+          <div class="value">10<sup>+</sup></div>
+        </div>
+        <div class="hero-meta-item">
+          <div class="label">Especialidades</div>
+          <div class="value">7<sup>+</sup></div>
+        </div>
+        <div class="hero-meta-item">
+          <div class="label">Atendimento</div>
+          <div class="value">Particular</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal reveal-delay-2">
+      <div class="hero-card hero-card-main">
+        <div class="hero-card-cross">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 4v16M4 12h16"/></svg>
+        </div>
+        <div class="hero-card-bottom">
+          <div class="micro">Cuidado integrado</div>
+          <h3>Diagnóstico, tratamento e acompanhamento — em um só lugar.</h3>
+          <p>Especialistas, exames e terapias trabalhando juntos pelo seu bem-estar.</p>
+        </div>
+      </div>
+
+      <div class="hero-card hero-card-tag">
+        <div class="tag-row">
+          <div class="tag-dot"></div>
+          <div>
+            <div class="tag-label">Atendendo agora</div>
+            <div class="tag-text">Seg–Sex · 8h às 18h</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card hero-card-stat">
+        <div class="num">2015</div>
+        <div class="desc">Desde a fundação</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== MANIFESTO ============== -->
+  <section class="manifesto">
+    <div class="manifesto-inner reveal">
+      <div class="manifesto-mark">"</div>
+      <h2>
+        Saúde não cabe numa consulta de quinze minutos. Por isso, há mais de uma década, escolhemos um caminho diferente: <strong>tempo para escutar</strong>, <strong>técnica para entender</strong>, <strong>ética para conduzir</strong>. Em cada paciente vemos uma história inteira — e não apenas um sintoma a tratar.
+      </h2>
+      <div class="manifesto-sig">Filosofia da casa · Desde 2015</div>
+    </div>
+  </section>
+
+  <!-- ============== ABOUT ============== -->
+  <section class="about" id="sobre">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow">Sobre a clínica</div>
+        <h2 class="section-title">Uma década cuidando da saúde do <em>extremo sul</em> baiano.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Fundada em 2015, a Clínica UltraDoctor nasceu com a missão de aproximar a medicina especializada da população do extremo sul da Bahia — sem que ninguém precisasse atravessar o estado em busca de cuidado de qualidade.</p>
+          <p>Funcionamos como uma policlínica: um corpo clínico multidisciplinar de médicos, fisioterapeutas, psicólogos e fonoaudiólogos, reunidos em um único endereço para oferecer consultas, exames complementares e acompanhamento contínuo.</p>
+          <p>É medicina ambulatorial particular, feita com escuta, técnica e compromisso. Para que o paciente saia da consulta entendendo o próprio caso — e não apenas com uma receita na mão.</p>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+              </div>
+              <h4>Tradição local</h4>
+              <p>Mais de 10 anos atendendo Teixeira de Freitas e região, com raízes na comunidade.</p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75M1 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/></svg>
+              </div>
+              <h4>Equipe multi</h4>
+              <p>Médicos, fisioterapeutas, psicólogos e fonoaudiólogos, sob um mesmo teto.</p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </div>
+              <h4>Exames no local</h4>
+              <p>Recursos para exames complementares no mesmo endereço da consulta.</p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <h4>Cuidado humano</h4>
+              <p>Atendimento particular, com tempo e escuta para cada paciente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== PROCESS / COMO ATENDEMOS ============== -->
+  <section class="process" id="atendimento">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow">Como atendemos</div>
+        <h2 class="section-title">A jornada do <em>cuidado</em>, do primeiro contato ao acompanhamento.</h2>
+        <p class="section-sub">Cada etapa pensada para que o paciente saia daqui entendendo o próprio caso, com um plano claro e ciente dos próximos passos.</p>
+      </div>
+
+      <div class="process-timeline reveal">
+        <div class="process-step">
+          <div class="process-num">01</div>
+          <h4>Agendamento</h4>
+          <p>Pelo WhatsApp ou telefone, com recepção que escuta antes de marcar.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">02</div>
+          <h4>Acolhimento</h4>
+          <p>Chegada sem corrida, recepção identificada e orientação inicial.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">03</div>
+          <h4>Consulta</h4>
+          <p>Tempo dedicado para anamnese, exame clínico e esclarecimento.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">04</div>
+          <h4>Avaliação</h4>
+          <p>Exames complementares no local, quando indicados pelo médico.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">05</div>
+          <h4>Plano</h4>
+          <p>Conduta explicada em linguagem clara, com orientações por escrito.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num">06</div>
+          <h4>Retorno</h4>
+          <p>Acompanhamento para reavaliar evolução e ajustar a conduta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== SPECIALTIES ============== -->
+  <section id="especialidades">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow">O que oferecemos</div>
+        <h2 class="section-title">Especialidades e <em>serviços</em>.</h2>
+        <p class="section-sub">Da consulta especializada às terapias contínuas, passando por exames complementares — uma estrutura pensada para resolver o cuidado em poucas visitas.</p>
+      </div>
+
+      <div class="specialties-grid reveal">
+        <div class="specialty" data-specialty="consultas">
+          <div class="specialty-num">01</div>
+          <div class="specialty-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7z"/></svg>
+          </div>
+          <h3>Consultas Especializadas</h3>
+          <p>Atendimento médico em diversas especialidades, com tempo dedicado para anamnese e diagnóstico apurado.</p>
+          <span class="specialty-cta">Ver equipe <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </div>
+
+        <div class="specialty" data-specialty="urologia">
+          <div class="specialty-num">02</div>
+          <div class="specialty-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>Urologia</h3>
+          <p>Saúde do trato urinário e reprodutor masculino, com prevenção, diagnóstico e tratamento clínico.</p>
+          <span class="specialty-cta">Ver equipe <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </div>
+
+        <div class="specialty" data-specialty="otorrino">
+          <div class="specialty-num">03</div>
+          <div class="specialty-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 14.5C8.5 12.5 9 10 11 9s4 .5 5 2.5c.5 1 .5 2 0 3-1 2-3.5 2.5-5 1.5z"/><path d="M3 12c0-5 4-9 9-9s9 4 9 9-4 9-9 9c-1.5 0-3-.4-4.3-1"/></svg>
+          </div>
+          <h3>Otorrinolaringologia</h3>
+          <p>Diagnóstico e tratamento de ouvido, nariz e garganta — para adultos e crianças.</p>
+          <span class="specialty-cta">Ver equipe <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </div>
+
+        <div class="specialty" data-specialty="exames">
+          <div class="specialty-num">04</div>
+          <div class="specialty-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 12l2 2 4-4"/><path d="M21 12c0 5-4 9-9 9s-9-4-9-9 4-9 9-9c2.5 0 4.7 1 6.4 2.6"/></svg>
+          </div>
+          <h3>Exames Complementares</h3>
+          <p>Recursos para exames de apoio diagnóstico, conduzidos no mesmo endereço da clínica.</p>
+          <span class="specialty-cta">Ver equipe <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </div>
+
+        <div class="specialty" data-specialty="fisioterapia">
+          <div class="specialty-num">05</div>
+          <div class="specialty-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3v18M18 3v18M6 8h12M6 16h12"/></svg>
+          </div>
+          <h3>Fisioterapia</h3>
+          <p>Reabilitação motora, recuperação pós-cirúrgica e tratamento de dores crônicas com profissionais qualificados.</p>
+          <span class="specialty-cta">Ver equipe <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </div>
+
+        <div class="specialty" data-specialty="psicologia">
+          <div class="specialty-num">06</div>
+          <div class="specialty-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3zM5 11v1a7 7 0 0 0 14 0v-1M12 19v3M8 22h8"/></svg>
+          </div>
+          <h3>Psicologia</h3>
+          <p>Acompanhamento psicológico para crianças, adolescentes e adultos, com sigilo e ética profissional.</p>
+          <span class="specialty-cta">Ver equipe <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </div>
+
+        <div class="specialty" data-specialty="fonoaudiologia">
+          <div class="specialty-num">07</div>
+          <div class="specialty-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h3M18 12h3M12 3v3M12 18v3"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <h3>Fonoaudiologia</h3>
+          <p>Avaliação e terapia de fala, voz, audição e linguagem — em todas as fases da vida.</p>
+          <span class="specialty-cta">Ver equipe <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </div>
+
+        <div class="specialty" data-specialty="outras">
+          <div class="specialty-num">08</div>
+          <div class="specialty-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          <h3>Outras Especialidades</h3>
+          <p>Consulte pelo WhatsApp a agenda atualizada — temos especialistas chegando de forma rotativa.</p>
+          <span class="specialty-cta">Ver equipe <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== DIFFERENTIATORS ============== -->
+  <section class="differentiators" id="diferenciais">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow">Por que UltraDoctor</div>
+        <h2 class="section-title">Os <em>quatro pilares</em> do nosso atendimento.</h2>
+        <p class="section-sub">Mais que uma clínica — um lugar pensado para que cada visita resolva, esclareça e acolha.</p>
+      </div>
+
+      <div class="diff-grid">
+        <div class="diff-item reveal">
+          <div class="diff-num">i.</div>
+          <h4>Tudo em um só lugar</h4>
+          <p>Consulta, exame e terapia no mesmo endereço, evitando deslocamentos e múltiplas filas.</p>
+        </div>
+        <div class="diff-item reveal reveal-delay-1">
+          <div class="diff-num">ii.</div>
+          <h4>Tempo para escutar</h4>
+          <p>Atendimento particular significa consulta com tempo adequado — não números na fila.</p>
+        </div>
+        <div class="diff-item reveal reveal-delay-2">
+          <div class="diff-num">iii.</div>
+          <h4>Profissionais qualificados</h4>
+          <p>Corpo clínico formado e atualizado, atuando dentro das suas áreas de especialidade.</p>
+        </div>
+        <div class="diff-item reveal reveal-delay-3">
+          <div class="diff-num">iv.</div>
+          <h4>Referência regional</h4>
+          <p>Mais de uma década atendendo Teixeira de Freitas e municípios vizinhos do extremo sul.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== STRUCTURE / ESTRUTURA E CUIDADO ============== -->
+  <section class="structure" id="estrutura">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow">Estrutura &amp; cuidado</div>
+        <h2 class="section-title">Ambiente preparado para <em>receber bem</em> e atender com técnica.</h2>
+        <p class="section-sub">Espaços projetados para que o atendimento aconteça com privacidade, conforto e os recursos necessários — para o paciente e para o profissional.</p>
+      </div>
+
+      <div class="structure-grid">
+        <div class="structure-card reveal">
+          <div class="structure-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h4>Ambiente da clínica</h4>
+          <p>Consultórios planejados para consulta médica, com isolamento acústico, iluminação adequada e identificação visual clara.</p>
+          <ul>
+            <li>Recepção ampla e climatizada</li>
+            <li>Salas individuais por especialidade</li>
+            <li>Espaço dedicado à fisioterapia</li>
+            <li>Banheiros adaptados</li>
+          </ul>
+        </div>
+
+        <div class="structure-card reveal reveal-delay-1">
+          <div class="structure-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h4>Recursos técnicos</h4>
+          <p>Equipamentos para apoio diagnóstico e terapêutico, mantidos sob calibração e protocolos de uso definidos.</p>
+          <ul>
+            <li>Instrumental para exames complementares</li>
+            <li>Aparelhos de fisioterapia atualizados</li>
+            <li>Sistema de prontuário digital</li>
+            <li>Receituário e atestado padronizados</li>
+          </ul>
+        </div>
+
+        <div class="structure-card reveal reveal-delay-2">
+          <div class="structure-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h4>Sigilo &amp; privacidade</h4>
+          <p>Compromisso com a ética profissional e com a Lei Geral de Proteção de Dados em todas as etapas do atendimento.</p>
+          <ul>
+            <li>Sigilo médico em qualquer atendimento</li>
+            <li>Dados armazenados conforme a LGPD</li>
+            <li>Atendimento individual e reservado</li>
+            <li>Documentos entregues em mãos</li>
+          </ul>
+        </div>
+
+        <div class="structure-card reveal">
+          <div class="structure-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h4>Protocolos de segurança</h4>
+          <p>Higienização, descarte adequado de materiais e fluxos definidos seguindo recomendações da Anvisa e dos conselhos profissionais.</p>
+          <ul>
+            <li>Higienização entre atendimentos</li>
+            <li>Descarte de perfurocortantes regulamentado</li>
+            <li>Esterilização de instrumental quando aplicável</li>
+            <li>Treinamento contínuo da equipe</li>
+          </ul>
+        </div>
+
+        <div class="structure-card reveal reveal-delay-1">
+          <div class="structure-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75M1 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/></svg>
+          </div>
+          <h4>Equipe formada</h4>
+          <p>Profissionais com formação reconhecida, registro ativo nos respectivos conselhos e atualização contínua.</p>
+          <ul>
+            <li>Médicos com registro no CRM-BA</li>
+            <li>Fisioterapeutas no CREFITO-7</li>
+            <li>Psicólogos no CRP-03</li>
+            <li>Fonoaudiólogos no CRFa-5</li>
+          </ul>
+        </div>
+
+        <div class="structure-card reveal reveal-delay-2">
+          <div class="structure-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          <h4>Comunicação aberta</h4>
+          <p>Recepção que responde, agenda flexível e canais diretos para dúvidas, reagendamentos e segunda opinião.</p>
+          <ul>
+            <li>WhatsApp dedicado à recepção</li>
+            <li>Confirmação prévia da consulta</li>
+            <li>Reagendamento sem custo</li>
+            <li>Encaminhamentos quando necessário</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== LOCATION ============== -->
+  <section id="localizacao">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow">Onde estamos</div>
+        <h2 class="section-title">Bairro Bela Vista, <em>fácil de chegar</em>.</h2>
+        <p class="section-sub">Endereço estratégico, próximo a pontos de referência conhecidos da cidade.</p>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-info reveal">
+          <div class="info-block">
+            <div class="info-block-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="micro">Endereço</div>
+              <h4>Rua Águas Claras, 813</h4>
+              <p>Bairro Bela Vista · Teixeira de Freitas/BA<br>CEP 45.990-280<br><span style="color: var(--ink-soft); font-size: 13px;">Próximo ao Rancho Gol/IFA</span></p>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-block-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <div class="micro">Horário</div>
+              <h4>Segunda a sexta</h4>
+              <p>8h às 18h<br><span style="color: var(--ink-soft); font-size: 13px;">Atendimento por agendamento</span></p>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-block-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="micro">Contatos</div>
+              <h4>Fale conosco</h4>
+              <p>
+                <a href="tel:+5573999840511">(73) 99984-0511 · WhatsApp</a><br>
+                <a href="tel:+5573988807628">(73) 98880-7628 · WhatsApp</a><br>
+                <a href="tel:+557330112200">(73) 3011-2200 · Fixo</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-wrap reveal reveal-delay-1">
+          <iframe
+            src="https://www.google.com/maps?q=Rua+Águas+Claras,+813,+Bela+Vista,+Teixeira+de+Freitas,+BA&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Localização Clínica UltraDoctor">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FAQ ============== -->
+  <section class="faq" id="duvidas">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow">Perguntas frequentes</div>
+        <h2 class="section-title">O que <em>todo paciente</em> costuma querer saber.</h2>
+        <p class="section-sub">Reunimos as dúvidas mais comuns. Se a sua não estiver aqui, fale com a recepção pelo WhatsApp.</p>
+      </div>
+
+      <div class="faq-grid reveal">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Como faço para agendar uma consulta?
+            <span class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>O agendamento pode ser feito por <strong>WhatsApp</strong> (forma mais rápida) ou pelo <strong>telefone fixo (73) 3011-2200</strong>. A recepção verifica a agenda do profissional, confirma o melhor horário e envia os dados da consulta.</p>
+              <p>Em casos de urgência clínica, a clínica não funciona como pronto-atendimento — orientamos procurar UPA ou hospital de referência.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            A clínica atende convênios?
+            <span class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>A UltraDoctor é uma clínica de <strong>atendimento particular</strong>. Essa escolha permite oferecer consultas com tempo adequado de escuta e clareza no encaminhamento — algo que nem sempre a lógica dos convênios permite.</p>
+              <p>Emitimos recibo discriminado para apresentação ao seu plano de saúde quando houver previsão de reembolso, e nota fiscal eletrônica para abatimento no Imposto de Renda.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Quais formas de pagamento são aceitas?
+            <span class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Aceitamos <strong>dinheiro, PIX, cartões de débito e crédito</strong>. Em alguns procedimentos é possível parcelar — confirme as condições com a recepção no momento do agendamento.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Quanto tempo dura uma consulta?
+            <span class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Trabalhamos com <strong>blocos de 30 a 60 minutos</strong> dependendo da especialidade e do tipo de consulta (primeira vez ou retorno). Esse tempo permite anamnese cuidadosa, exame clínico, esclarecimento de dúvidas e orientações por escrito.</p>
+              <p>Em sessões de fisioterapia e fonoaudiologia, o tempo padrão é definido pelo plano terapêutico do profissional.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Posso cancelar ou remarcar uma consulta?
+            <span class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Sim. Pedimos apenas que o cancelamento ou reagendamento seja comunicado com <strong>antecedência mínima de 4 horas</strong> — assim conseguimos abrir o horário para outro paciente que esteja aguardando.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Crianças e adolescentes podem ser atendidos?
+            <span class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Sim. Atendemos crianças e adolescentes nas especialidades de <strong>otorrinolaringologia pediátrica, fonoaudiologia, psicologia infantil e fisioterapia</strong>, sempre com a presença de pai, mãe ou responsável legal.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            A clínica é acessível para pessoas com mobilidade reduzida?
+            <span class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Sim. A entrada e os principais ambientes são acessíveis para cadeirantes e pessoas com mobilidade reduzida. Banheiros adaptados estão disponíveis no térreo. Em caso de dúvida sobre acesso a algum atendimento específico, fale com a recepção previamente.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Como funciona o sigilo dos meus dados?
+            <span class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Todo atendimento é coberto pelo <strong>sigilo profissional</strong> previsto nos códigos de ética dos respectivos conselhos (CRM, CRP, CREFITO, CRFa). Seu prontuário é digital, com acesso restrito ao profissional responsável.</p>
+              <p>Tratamos seus dados de acordo com a <strong>LGPD (Lei Geral de Proteção de Dados)</strong>: coletamos apenas o necessário, não compartilhamos com terceiros sem autorização e mantemos os registros pelo prazo legal.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Vocês emitem laudos, atestados e relatórios?
+            <span class="faq-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Sim. Os profissionais emitem <strong>atestados, receituários, solicitação de exames, relatórios e laudos</strong> dentro de suas áreas de competência, conforme cada quadro clínico exija. Pedimos que solicite ao final da consulta para que o documento seja emitido com calma e precisão.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== CTA ============== -->
+  <section class="cta">
+    <div class="cta-inner reveal">
+      <h2>Cuidar da saúde <em>começa</em> com uma conversa.</h2>
+      <p>Fale agora com a recepção pelo WhatsApp e agende sua consulta de forma rápida — sem espera no telefone.</p>
+      <div class="cta-actions">
+        <a href="https://wa.me/5573999840511?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5 0-.2 0-.4-.1-.5 0-.1-.7-1.6-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.5.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a href="tel:+557330112200" class="btn btn-outline btn-lg">Ligar para a clínica</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ============== FOOTER ============== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-mark">+</span>
+          Ultra<span>Doctor</span>
+        </div>
+        <p>Clínica de medicina especializada com mais de 10 anos de tradição em Teixeira de Freitas, Bahia. Atendimento particular, multidisciplinar e humanizado.</p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Navegação</h5>
+        <ul>
+          <li><a href="#sobre">A Clínica</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Contato</h5>
+        <ul>
+          <li><a href="https://wa.me/5573999840511">(73) 99984-0511</a></li>
+          <li><a href="https://wa.me/5573988807628">(73) 98880-7628</a></li>
+          <li><a href="tel:+557330112200">(73) 3011-2200</a></li>
+          <li><a href="mailto:financeiro.ultradoctor@gmail.com">E-mail</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Encontre-nos</h5>
+        <ul>
+          <li><a href="https://www.instagram.com/ultradoctor_/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/UltraDoctorEsp/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.google.com/maps?q=Rua+Águas+Claras,+813,+Bela+Vista,+Teixeira+de+Freitas,+BA" target="_blank" rel="noopener">Google Maps</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© <span id="year"></span> Clínica UltraDoctor · Policlínica CBV Ltda · CNPJ 23.151.891/0001-82</div>
+      <div class="legal">
+        <span>Responsável Técnico: a confirmar</span>
+        <span>Diretor Médico: a confirmar</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============== TEAM MODAL ============== -->
+  <!-- Conteúdo é populado dinamicamente pelo JS abaixo. -->
+  <div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal" id="modalContent">
+      <button class="modal-close" id="modalClose" aria-label="Fechar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-header">
+        <div class="modal-eyebrow" id="modalEyebrow">Equipe especializada</div>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-sub" id="modalSub"></p>
+      </div>
+      <div class="modal-body">
+        <div class="doctors-grid" id="doctorsGrid"></div>
+        <div class="modal-footer-note">
+          <strong>Não encontrou o profissional ideal?</strong> Nossa agenda é dinâmica — alguns especialistas atendem em dias específicos da semana.
+          <a href="https://wa.me/5573999840511?text=Olá!%20Gostaria%20de%20informações%20sobre%20a%20agenda%20da%20clínica." target="_blank" rel="noopener" style="color: var(--clay); font-weight: 500;">Fale com a recepção pelo WhatsApp →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============== WHATSAPP FLOAT ============== -->
+  <a href="https://wa.me/5573999840511?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta." class="wa-float" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5 0-.2 0-.4-.1-.5 0-.1-.7-1.6-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.5.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+  </a>
+
+  <script>
+    // Sticky header
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 40) header.classList.add('scrolled');
+      else header.classList.remove('scrolled');
+    });
+
+    // Mobile menu
+    const menuToggle = document.getElementById('menuToggle');
+    const navMobile = document.getElementById('navMobile');
+    menuToggle.addEventListener('click', () => navMobile.classList.toggle('open'));
+    function closeMobile() { navMobile.classList.remove('open'); }
+
+    // Reveal on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ====================================================================
+    // EQUIPE MÉDICA — DADOS FICTÍCIOS (substituir quando receber dados reais)
+    // ====================================================================
+    // Estrutura: cada chave é o data-specialty do card.
+    // Para trocar a foto: substitua "initials" + "gradient" por "photo": "url-da-foto.jpg"
+    // O CSS detecta automaticamente: se houver photo, usa imagem; senão, gradient + iniciais.
+    // ====================================================================
+    const doctors = {
+      consultas: {
+        title: 'Consultas <em>Especializadas</em>',
+        sub: 'Médicos clínicos que conduzem a primeira escuta, identificam o quadro e direcionam o cuidado.',
+        list: [
+          { name: 'Dra. Helena Vasconcelos', title: 'Clínica Médica · Cardiologia', registry: 'CRM-BA 00000', education: 'Universidade Federal da Bahia', schedule: 'Segunda, quarta e sexta', initials: 'HV', gradient: 'linear-gradient(135deg, #1F5A45, #0E3B2E)' },
+          { name: 'Dr. Rafael Nóbrega', title: 'Clínica Médica · Endocrinologia', registry: 'CRM-BA 00000', education: 'Universidade Federal de Minas Gerais', schedule: 'Terça e quinta', initials: 'RN', gradient: 'linear-gradient(135deg, #B85C38, #8B3F22)' },
+          { name: 'Dra. Mariana Coutinho', title: 'Geriatria', registry: 'CRM-BA 00000', education: 'Universidade Federal do Espírito Santo', schedule: 'Quartas-feiras', initials: 'MC', gradient: 'linear-gradient(135deg, #C9A961, #8B7339)' }
+        ]
+      },
+      urologia: {
+        title: '<em>Urologia</em>',
+        sub: 'Cuidado integral da saúde urinária e reprodutora masculina — prevenção, exames e tratamentos clínicos.',
+        list: [
+          { name: 'Dr. Marcus Vinícius Andrade', title: 'Urologista', registry: 'CRM-BA 00000', education: 'Universidade Federal da Bahia · Residência HC-USP', schedule: 'Segundas e quintas', initials: 'MA', gradient: 'linear-gradient(135deg, #0E3B2E, #1F5A45)' },
+          { name: 'Dr. Eduardo Tavares', title: 'Urologia · Andrologia', registry: 'CRM-BA 00000', education: 'Universidade Estadual de Campinas', schedule: 'Quartas e sextas', initials: 'ET', gradient: 'linear-gradient(135deg, #4A6B5A, #2D4A3D)' }
+        ]
+      },
+      otorrino: {
+        title: '<em>Otorrinolaringologia</em>',
+        sub: 'Avaliação e tratamento de ouvido, nariz e garganta — para todas as idades.',
+        list: [
+          { name: 'Dr. Henrique Lacerda', title: 'Otorrinolaringologia', registry: 'CRM-BA 00000', education: 'Universidade Federal de Pernambuco', schedule: 'Segundas, quartas e sextas', initials: 'HL', gradient: 'linear-gradient(135deg, #B85C38, #6E2F1A)' },
+          { name: 'Dra. Camila Borges', title: 'Otorrino Pediátrica', registry: 'CRM-BA 00000', education: 'Universidade Federal Fluminense', schedule: 'Terças e quintas (manhãs)', initials: 'CB', gradient: 'linear-gradient(135deg, #C9A961, #A88439)' }
+        ]
+      },
+      exames: {
+        title: 'Exames <em>Complementares</em>',
+        sub: 'Equipe técnica responsável pela realização e laudo dos exames de apoio diagnóstico.',
+        list: [
+          { name: 'Dra. Patrícia Soares', title: 'Coordenação Técnica', registry: 'CRM-BA 00000', education: 'Especialista em Imagenologia · UFRJ', schedule: 'Segunda a sexta', initials: 'PS', gradient: 'linear-gradient(135deg, #0E3B2E, #4A6B5A)' },
+          { name: 'Téc. Lucas Pimentel', title: 'Técnico em Radiologia', registry: 'CRTR 00000', education: 'IFBA · Curso técnico', schedule: 'Segunda a sexta', initials: 'LP', gradient: 'linear-gradient(135deg, #1F5A45, #0E3B2E)' }
+        ]
+      },
+      fisioterapia: {
+        title: '<em>Fisioterapia</em>',
+        sub: 'Reabilitação motora, alívio de dor e recuperação funcional com técnicas baseadas em evidência.',
+        list: [
+          { name: 'Dr. Thiago Rocha', title: 'Fisioterapia Ortopédica', registry: 'CREFITO-7 00000', education: 'Universidade Católica do Salvador', schedule: 'Segunda a sexta · 8h às 18h', initials: 'TR', gradient: 'linear-gradient(135deg, #B85C38, #8B3F22)' },
+          { name: 'Dra. Beatriz Macedo', title: 'Fisioterapia Neurofuncional', registry: 'CREFITO-7 00000', education: 'Universidade Federal da Bahia', schedule: 'Segunda, quarta e sexta', initials: 'BM', gradient: 'linear-gradient(135deg, #1F5A45, #0E3B2E)' },
+          { name: 'Dr. Vinícius Aragão', title: 'Fisioterapia Esportiva · RPG', registry: 'CREFITO-7 00000', education: 'Pós-graduação em Fisiologia do Exercício', schedule: 'Tardes de terça e quinta', initials: 'VA', gradient: 'linear-gradient(135deg, #C9A961, #8B7339)' }
+        ]
+      },
+      psicologia: {
+        title: '<em>Psicologia</em>',
+        sub: 'Espaço de escuta para crianças, adolescentes e adultos — com sigilo, técnica e acolhimento.',
+        list: [
+          { name: 'Dra. Larissa Castro', title: 'Psicologia Clínica · TCC', registry: 'CRP-03 00000', education: 'Universidade Federal da Bahia', schedule: 'Segunda a sexta', initials: 'LC', gradient: 'linear-gradient(135deg, #4A6B5A, #1F5A45)' },
+          { name: 'Dr. Felipe Siqueira', title: 'Psicologia · Adolescentes', registry: 'CRP-03 00000', education: 'Universidade Católica de Salvador', schedule: 'Tardes e início de noite', initials: 'FS', gradient: 'linear-gradient(135deg, #B85C38, #6E2F1A)' }
+        ]
+      },
+      fonoaudiologia: {
+        title: '<em>Fonoaudiologia</em>',
+        sub: 'Avaliação e terapia de fala, voz, audição e linguagem em todas as fases da vida.',
+        list: [
+          { name: 'Dra. Juliana Ramos', title: 'Fonoaudiologia Pediátrica', registry: 'CRFa-5 00000', education: 'Pontifícia Universidade Católica de São Paulo', schedule: 'Manhãs de segunda a quinta', initials: 'JR', gradient: 'linear-gradient(135deg, #C9A961, #A88439)' },
+          { name: 'Dr. Bruno Castelo Branco', title: 'Audiologia · Voz', registry: 'CRFa-5 00000', education: 'Universidade Federal de São Paulo', schedule: 'Quartas e sextas', initials: 'BC', gradient: 'linear-gradient(135deg, #0E3B2E, #1F5A45)' }
+        ]
+      },
+      outras: {
+        title: 'Outras <em>Especialidades</em>',
+        sub: 'A clínica recebe especialistas em sistema rotativo. Confirme com a recepção a agenda da semana.',
+        list: [
+          { name: 'Dra. Renata Albuquerque', title: 'Dermatologia · Quinzenal', registry: 'CRM-BA 00000', education: 'Universidade Federal da Bahia', schedule: 'Quintas alternadas', initials: 'RA', gradient: 'linear-gradient(135deg, #B85C38, #8B3F22)' },
+          { name: 'Dr. Sérgio Veloso', title: 'Ortopedia · Mensal', registry: 'CRM-BA 00000', education: 'Universidade de São Paulo', schedule: 'Primeira sexta do mês', initials: 'SV', gradient: 'linear-gradient(135deg, #1F5A45, #0E3B2E)' }
+        ]
+      }
+    };
+
+    // ====================================================================
+    // MODAL: abrir, fechar, popular
+    // ====================================================================
+    const modal = document.getElementById('modal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalSub = document.getElementById('modalSub');
+    const doctorsGrid = document.getElementById('doctorsGrid');
+    const modalClose = document.getElementById('modalClose');
+
+    function buildAvatar(doc) {
+      if (doc.photo) {
+        return `<div class="doctor-avatar" style="background-image: url('${doc.photo}');"></div>`;
+      }
+      return `<div class="doctor-avatar" style="background: ${doc.gradient};">${doc.initials}</div>`;
+    }
+
+    function buildDoctorCard(doc) {
+      const waMessage = encodeURIComponent(`Olá! Gostaria de agendar uma consulta com ${doc.name}.`);
+      return `
+        <div class="doctor-card">
+          ${buildAvatar(doc)}
+          <h3 class="doctor-name">${doc.name}</h3>
+          <div class="doctor-title">${doc.title}</div>
+          <div class="doctor-meta">
+            <div class="doctor-meta-row">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              <div><strong>Atende:</strong> ${doc.schedule}</div>
+            </div>
+            <div class="doctor-meta-row">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <div>${doc.education}</div>
+            </div>
+            <div class="doctor-meta-row">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <div>${doc.registry}</div>
+            </div>
+          </div>
+          <a href="https://wa.me/5573999840511?text=${waMessage}" target="_blank" rel="noopener" class="doctor-cta">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5 0-.2 0-.4-.1-.5 0-.1-.7-1.6-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.4c1.5.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+            Agendar
+          </a>
+        </div>
+      `;
+    }
+
+    function openModal(specialty) {
+      const data = doctors[specialty];
+      if (!data) return;
+      modalTitle.innerHTML = data.title;
+      modalSub.textContent = data.sub;
+      doctorsGrid.innerHTML = data.list.map(buildDoctorCard).join('');
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('modal-open');
+      // Focus on close button for accessibility
+      setTimeout(() => modalClose.focus(), 400);
+    }
+
+    function closeModal() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('modal-open');
+    }
+
+    document.querySelectorAll('.specialty[data-specialty]').forEach(card => {
+      card.addEventListener('click', () => openModal(card.dataset.specialty));
+      card.setAttribute('role', 'button');
+      card.setAttribute('tabindex', '0');
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openModal(card.dataset.specialty);
+        }
+      });
+    });
+
+    modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+    });
+
+    // ====================================================================
+    // FAQ accordion
+    // ====================================================================
+    document.querySelectorAll('.faq-item').forEach(item => {
+      const btn = item.querySelector('.faq-question');
+      const answer = item.querySelector('.faq-answer');
+      btn.addEventListener('click', () => {
+        const isOpen = item.classList.contains('open');
+        // Close all others
+        document.querySelectorAll('.faq-item.open').forEach(other => {
+          if (other !== item) {
+            other.classList.remove('open');
+            other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+            other.querySelector('.faq-answer').style.maxHeight = '0';
+          }
+        });
+        // Toggle this one
+        item.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(!isOpen));
+        answer.style.maxHeight = isOpen ? '0' : answer.scrollHeight + 'px';
+      });
+    });
+  </script>
+</body>
+</html>
